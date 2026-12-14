@@ -1,0 +1,28 @@
+services:
+  bot-altas:
+    build: .
+    image: pappeletas-bot-altas:latest
+    container_name: pappeletas-bot-altas
+    init: true
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - TZ=Europe/Madrid
+      - ALTA_STATE_DB=/data/altas_estado.sqlite3   # dentro del contenedor, en el volumen (el .env del Mac usa ./)
+      - PYTHONUNBUFFERED=1
+    volumes:
+      # Monta el código para aplicar cambios con 'docker compose restart bot-altas' (igual que Centux v2)
+      - ./alta_colectivo:/app/alta_colectivo
+      - bot_altas_data:/data
+      - ./eventos:/app/eventos:ro   # altas manuales: deja aquí el .json del pago
+    restart: unless-stopped
+    mem_limit: 256m
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  bot_altas_data:

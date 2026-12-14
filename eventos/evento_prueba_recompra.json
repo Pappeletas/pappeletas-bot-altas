@@ -1,0 +1,11 @@
+{
+  "referencia": "PAP-PRUEBA-RECOMPRA-01",
+  "metodo_pago": "paypal",
+  "nombre_colectivo": "Prueba Activaciones BOT",
+  "nombre": "Jorge",
+  "apellidos": "Campoy",
+  "email": "jorgecampoy+bot@gmail.com",
+  "telefono": "656822792",
+  "importe": 0,
+  "codigo_comercial": null
+}

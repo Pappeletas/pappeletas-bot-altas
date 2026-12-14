@@ -1,0 +1,11 @@
+{
+  "referencia": "PAP-PRUEBA-BOT-01",
+  "metodo_pago": "paypal",
+  "nombre_colectivo": "Prueba Activaciones BOT",
+  "nombre": "NOMBRE",
+  "apellidos": "APELLIDOS",
+  "email": "jorgecampoy+bot@gmail.com",
+  "telefono": "600000000",
+  "importe": 0,
+  "codigo_comercial": null
+}
