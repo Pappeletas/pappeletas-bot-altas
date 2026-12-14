@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -e
 
-cd /Users/jcbpappeletas/pappeletas-bot-altas
+cd /Users/jcbpappeletas/Pappeletas/bots/bot-altas
 
 echo "📦 1. Empaquetando código actualizado (SIN .env ni base de datos)..."
 tar -czf /tmp/bot_altas_update.tar.gz alta_colectivo Dockerfile docker-compose.yml requirements.txt
